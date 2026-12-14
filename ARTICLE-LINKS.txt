@@ -1,0 +1,15 @@
+Each article has its own address. After the site is live, replace YOUR-SITE with your real address
+(for example https://your-blog.netlify.app) and copy any line to share it.
+
+Beyond the Visual          YOUR-SITE/
+Human Senses               YOUR-SITE/human-senses
+The UX of Latency 1        YOUR-SITE/ux-of-latency-1
+The UX of Latency 2        YOUR-SITE/ux-of-latency-2
+The UX of Compost 1        YOUR-SITE/ux-of-compost-1
+The UX of Compost 2        YOUR-SITE/ux-of-compost-2
+The UX of Here 1           YOUR-SITE/ux-of-here-1
+The UX of Here 2           YOUR-SITE/ux-of-here-2
+The UX of Three 1          YOUR-SITE/ux-of-three-1
+
+Tip: open an article, then copy the address from the browser bar, or right-click its name in the
+sidebar and choose "Copy link address".
